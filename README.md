@@ -1,3 +1,5 @@
+![Hayase Yuuka (Pajama) wallpaper preview](assets/loading.jpg)
+
 # Hayase Yuuka (Pajama)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
